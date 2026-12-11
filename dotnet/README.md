@@ -24,3 +24,8 @@ Los datos se guardan en memoria.
 El pedido está incompleto a propósito: descubrí qué falta decidir.
 
 Probar a mano: `dotnet run --project src/Liga.Api` (puerto 5080)
+
+## Implementado
+- `POST /partidos`: crea un partido con `id` autoincremental (`201`) o actualiza los goles si ya existe `fecha` + `local` + `visitante` (`200`). Valida goles `>= 0`, `fecha >= 1`, `local != visitante` (`400`) y existencia de equipos (`404`).
+- `GET /equipos/{id}/partidos`: devuelve todos los partidos del equipo (jugados y pendientes) ordenados por `fecha`, o `404` si no existe.
+- Tests: `dotnet test --filter "Category!=E2E"` (unitarios) y `dotnet test --filter "Category=E2E"` (E2E).
