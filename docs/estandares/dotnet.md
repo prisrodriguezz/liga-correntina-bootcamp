@@ -37,6 +37,8 @@ tests/Liga.Api.Tests/
 
 - Endpoint (lambda o método): máximo 15 líneas.
 - Clase: máximo 120 líneas.
+- Validar datos de entrada en el endpoint (ej. goles no negativos, equipos distintos y existentes) devolviendo `400 Bad Request` o `404 Not Found` según corresponda.
+- Los métodos de negocio o validación pura deben estar separados del mapeo HTTP (ej. en `Servicios/` o en el `record`) para poder testearlos sin levantar el servidor.
 
 ## Tests
 
