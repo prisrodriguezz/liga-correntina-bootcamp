@@ -10,3 +10,8 @@
 El pedido está incompleto a propósito: descubrí qué falta decidir.
 
 Probar a mano: `npm run dev`
+
+## Tarjeta de partido (`TarjetaPartido`)
+- Muestra cada partido de `src/data/partidos.json` en `src/App.tsx` con fecha, nombres completos de equipos, marcador y resultado (`Ganador: <equipo>` con el ganador en negrita, `Empate` o `Por jugar`).
+- Tests unitarios: `npm test` (en `react/`).
+- E2E: `npm run e2e` (en `react/`).
