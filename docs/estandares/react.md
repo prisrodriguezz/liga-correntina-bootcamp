@@ -31,6 +31,8 @@ src/
 - El componente recibe datos por props; no hace `fetch` directo (eso va en un hook).
 - Lógica pura (cálculos) fuera del componente, en funciones testeables.
 - Sin estado global ni librerías nuevas.
+- Si un partido aún no se jugó (`golesLocal === null` o `golesVisitante === null`), mostrar un texto explícito como `"Por jugar"` en lugar de guiones ambiguos o `0`.
+- Todo texto visible e interacción del componente debe ser accesible por rol o texto semántico (`article`, `heading`, `button`), sin depender de atributos `data-testid`.
 
 ## Límites propios
 
